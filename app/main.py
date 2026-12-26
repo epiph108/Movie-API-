@@ -1,5 +1,7 @@
 from fastapi import FastAPI
 from app import models
+from app.models.movie import Movie
+from app.models.user import User
 from app.core.config import settings
 from app.db.database import Base, engine
 
